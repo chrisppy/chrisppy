@@ -6,7 +6,7 @@ I write Rust and Nix, and build the tools I want to use every day. Most of my op
 
 - **[pressbox](https://github.com/red-oxide/pressbox)**: self-hosted feed aggregator for news, podcasts and video, with an [iced](https://iced.rs) desktop client, plus [Apple](https://github.com/red-oxide/pressbox-darwin) and [Android](https://github.com/red-oxide/pressbox-android) clients
 - **[birdland](https://github.com/red-oxide/birdland)**: a Quickshell-based desktop shell suite
-- **[base24-themes](https://github.com/red-oxide/base24-themes)**: Base24 color themes for Nix, with converters and NixOS/Home Manager modules that theme apps from all 24 colors
+- **[twinight](https://github.com/red-oxide/twinight)**: Base24 color themes for Nix, with converters and NixOS/Home Manager modules that theme apps from all 24 colors
 - **[rebar](https://github.com/red-oxide/rebar)**: declarative Steel plugins and config for Helix on Nix
 - **[devfmt](https://github.com/red-oxide/devfmt)**: one formatting setup for all my repos, built on treefmt-nix
 - **[rivet](https://github.com/red-oxide/rivet)**: the Zola theme behind my site and red-oxide.org
