@@ -11,13 +11,13 @@ I write Rust and Nix, and build the tools I want to use every day. Most of my op
 - **[rebar](https://github.com/red-oxide/rebar)**: declarative Steel plugins and config for Helix on Nix
 - **[devfmt](https://github.com/red-oxide/devfmt)**: one formatting setup for all my repos, built on treefmt-nix
 - **[rivet](https://github.com/red-oxide/rivet)**: the Zola theme behind my site and red-oxide.org
+- **[linedrive](https://github.com/red-oxide/linedrive)**: a disc ripper for a Jellyfin library, where nothing is ripped until you approve what each title becomes
 
 **Personal**
 
 - **[ridgeline](https://github.com/chrisppy/ridgeline)**: my NixOS configuration, with hosts named after Appalachian ridges: niri + birdland on the desktops, Home Assistant and self-hosted services on the server
 - **[freecad-flake](https://github.com/chrisppy/freecad-flake)**: FreeCAD as a Nix flake, with pinned workbench plugins
 - **[constructcraft-flake](https://github.com/chrisppy/constructcraft-flake)**: ConstructCraft, an open-source BIM app, packaged for Nix
-- **[arm-flake](https://github.com/chrisppy/arm-flake)**: Automatic Ripping Machine on NixOS without its container, encoding on Intel Quick Sync
 - **[chris](https://github.com/chrisppy/chris)**: source for my website
 
 🌐 [chris.palmerlife.online](https://chris.palmerlife.online) · 🔩 [red-oxide.org](https://red-oxide.org)
